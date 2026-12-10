@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeffrey Bi | Portfolio</title>
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        /* Navigation */
+        header {
+            padding: 25px 0;
+            border-bottom: 1px solid #263449;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav ul a {
+            color: #cbd5e1;
+            transition: color 0.2s;
+        }
+
+        nav ul a:hover {
+            color: #60a5fa;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 0 85px;
+        }
+
+        .hero-label {
+            color: #60a5fa;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 7vw, 4.5rem);
+            color: #f8fafc;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 65px 0;
+        }
+
+        .section-heading {
+            margin-bottom: 30px;
+        }
+
+        .section-heading h2 {
+            font-size: 2rem;
+            color: #f8fafc;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: #94a3b8;
+        }
+
+        /* Final Project */
+        .featured-project {
+            background: linear-gradient(135deg, #1e293b, #172554);
+            border: 1px solid #334155;
+            border-radius: 16px;
+            padding: 35px;
+        }
+
+        .featured-project .tag {
+            display: inline-block;
+            background-color: #1e40af;
+            color: #bfdbfe;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 18px;
+        }
+
+        .featured-project h3 {
+            font-size: 1.6rem;
+            color: #f8fafc;
+            margin-bottom: 12px;
+        }
+
+        .featured-project p {
+            color: #cbd5e1;
+            max-width: 750px;
+        }
+
+        /* Weekly Work Cards */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .project-card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            padding: 28px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #60a5fa;
+        }
+
+        .project-number {
+            color: #60a5fa;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            font-size: 1.35rem;
+            color: #f8fafc;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #94a3b8;
+            margin-bottom: 22px;
+        }
+
+        .project-link {
+            display: inline-block;
+            color: #60a5fa;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        .project-link:hover {
+            color: #bfdbfe;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid #263449;
+            padding: 30px 0;
+            text-align: center;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 18px;
+            }
+
+            .hero {
+                padding: 70px 0;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-project {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">JB.</a>
+
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#final-project">Final Project</a></li>
+                    <li><a href="#weekly-work">Weekly Work</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / About -->
+    <main>
+        <section class="hero" id="about">
+            <div class="container">
+                <div class="hero-label">HNPG018 · Project Portfolio</div>
+
+                <h1>Hi, I'm <span>Jeffrey Bi.</span></h1>
+
+                <p>
+                    Welcome to my HNPG018 class portfolio! Throughout this class,
+                    I explored interactive experiences with coding, circuits,
+                    website development, and other creative technologies.
+                    This website showcases the projects I created and the skills
+                    I developed along the way.
+                </p>
+            </div>
+        </section>
+
+        <!-- Final Project -->
+        <section id="final-project">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Final Project</h2>
+                    <p>Bringing multiple skills together into one experience.</p>
+                </div>
+
+                <div class="featured-project">
+                    <span class="tag">Featured Project</span>
+
+                    <h3>An Interactive Story</h3>
+
+                    <p>
+                        For our final project, we combined our skills in Twine
+                        and local AI engines to create a complex interactive
+                        story. The experience follows our main character as
+                        they get ready for a date, allowing us to explore
+                        storytelling, decision-making, and the possibilities
+                        of combining artificial intelligence with interactive
+                        media.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weekly Work -->
+        <section id="weekly-work">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Weekly Work</h2>
+                    <p>A collection of projects and skills developed throughout the course.</p>
+                </div>
+
+                <div class="project-grid">
+
+                    <!-- 3D Printing -->
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 01</div>
+
+                        <h3>3D Printing</h3>
+
+                        <p>
+                            I designed and modeled my own functional phone
+                            stand using 3D modeling software, then brought
+                            the design to life by 3D printing it.
+                        </p>
+
+                        <a
+                            href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-3-3d-printing-jbi017/tree/main"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link"
+                        >
+                            View Project on GitHub →
+                        </a>
+                    </article>
+
+                    <!-- Machine Learning -->
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 02</div>
+
+                        <h3>Machine Learning</h3>
+
+                        <p>
+                            I developed a machine learning program that learns
+                            from a database and detects objects through my
+                            camera, displaying a predicted color and a
+                            confidence percentage for each detection.
+                        </p>
+
+                        <a
+                            href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-7-machine-learning-jbi017"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link"
+                        >
+                            View Project on GitHub →
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Jeffrey Bi · HNPG018 Portfolio</p>
+        </div>
+    </footer>
+
+</body>
+</html>
