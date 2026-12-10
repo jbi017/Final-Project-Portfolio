@@ -4,10 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeffrey Bi | HNPG018 Portfolio</title>
+    <title>Jeffrey Bi | Portfolio</title>
 
     <style>
-        /* General Styling */
         * {
             margin: 0;
             padding: 0;
@@ -26,8 +25,14 @@
         }
 
         a {
-            color: inherit;
+            color: #60a5fa;
             text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            color: #bfdbfe;
+            text-decoration: underline;
         }
 
         .container {
@@ -36,7 +41,6 @@
             margin: auto;
         }
 
-        /* Navigation */
         header {
             padding: 25px 0;
             border-bottom: 1px solid #263449;
@@ -62,14 +66,8 @@
 
         nav ul a {
             color: #cbd5e1;
-            transition: color 0.2s;
         }
 
-        nav ul a:hover {
-            color: #60a5fa;
-        }
-
-        /* Hero Section */
         .hero {
             padding: 100px 0 85px;
         }
@@ -99,7 +97,6 @@
             font-size: 1.1rem;
         }
 
-        /* Section Styling */
         section {
             padding: 65px 0;
         }
@@ -118,7 +115,6 @@
             color: #94a3b8;
         }
 
-        /* Final Project */
         .featured-project {
             background: linear-gradient(135deg, #1e293b, #172554);
             border: 1px solid #334155;
@@ -126,7 +122,7 @@
             padding: 35px;
         }
 
-        .featured-project .tag {
+        .tag {
             display: inline-block;
             background-color: #1e40af;
             color: #bfdbfe;
@@ -148,20 +144,18 @@
             margin-bottom: 22px;
         }
 
-        /* Project Links */
         .project-link {
             display: inline-block;
-            color: #60a5fa;
             font-weight: bold;
             font-size: 0.95rem;
-            transition: color 0.2s;
         }
 
-        .project-link:hover {
-            color: #bfdbfe;
+        .repository-url {
+            display: block;
+            margin-top: 12px;
+            font-size: 0.9rem;
         }
 
-        /* Weekly Work Cards */
         .project-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -199,7 +193,6 @@
             margin-bottom: 22px;
         }
 
-        /* Footer */
         footer {
             border-top: 1px solid #263449;
             padding: 30px 0;
@@ -208,7 +201,6 @@
             font-size: 0.9rem;
         }
 
-        /* Responsive Design */
         @media (max-width: 650px) {
             nav {
                 flex-direction: column;
@@ -236,12 +228,10 @@
 
 <body>
 
-    <!-- Navigation -->
     <header>
         <div class="container">
             <nav>
                 <a href="#" class="logo">JB.</a>
-
                 <ul>
                     <li><a href="#about">About</a></li>
                     <li><a href="#final-project">Final Project</a></li>
@@ -253,7 +243,7 @@
 
     <main>
 
-        <!-- About Section -->
+        <!-- ABOUT -->
         <section class="hero" id="about">
             <div class="container">
                 <div class="hero-label">HNPG018 · Project Portfolio</div>
@@ -270,15 +260,17 @@
             </div>
         </section>
 
-        <!-- Final Project -->
+        <!-- FINAL PROJECT -->
         <section id="final-project">
             <div class="container">
+
                 <div class="section-heading">
                     <h2>Final Project</h2>
                     <p>Bringing multiple skills together into one experience.</p>
                 </div>
 
                 <div class="featured-project">
+
                     <span class="tag">Featured Project</span>
 
                     <h3>An Interactive Story</h3>
@@ -293,7 +285,8 @@
                         media.
                     </p>
 
-                    <!-- FINAL PROJECT GITHUB LINK -->
+                    <h4>Final Project GitHub Repository:</h4>
+
                     <a
                         href="https://github.com/achen683-hash/HNPG018-Final-Repo"
                         target="_blank"
@@ -303,13 +296,23 @@
                         View Final Project on GitHub →
                     </a>
 
+                    <a
+                        href="https://github.com/achen683-hash/HNPG018-Final-Repo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="repository-url"
+                    >
+                        https://github.com/achen683-hash/HNPG018-Final-Repo
+                    </a>
+
                 </div>
             </div>
         </section>
 
-        <!-- Weekly Work -->
+        <!-- WEEKLY WORK -->
         <section id="weekly-work">
             <div class="container">
+
                 <div class="section-heading">
                     <h2>Weekly Work</h2>
                     <p>A collection of projects and skills developed throughout the course.</p>
@@ -317,8 +320,9 @@
 
                 <div class="project-grid">
 
-                    <!-- Project 1: 3D Printing -->
+                    <!-- 3D PRINTING -->
                     <article class="project-card">
+
                         <div class="project-number">PROJECT 01</div>
 
                         <h3>3D Printing</h3>
@@ -337,10 +341,12 @@
                         >
                             View 3D Printing Project on GitHub →
                         </a>
+
                     </article>
 
-                    <!-- Project 2: Machine Learning -->
+                    <!-- MACHINE LEARNING -->
                     <article class="project-card">
+
                         <div class="project-number">PROJECT 02</div>
 
                         <h3>Machine Learning</h3>
@@ -360,6 +366,7 @@
                         >
                             View Machine Learning Project on GitHub →
                         </a>
+
                     </article>
 
                 </div>
@@ -368,7 +375,6 @@
 
     </main>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
             <p>© 2026 Jeffrey Bi · HNPG018 Portfolio</p>
